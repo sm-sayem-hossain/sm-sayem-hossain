@@ -8,7 +8,7 @@
 
 Full Stack Developer
 
-<sub><img src="https://raw.githubusercontent.com/sm-sayem-hossain/sm-sayem-hossain/main/assets/edu.svg?v=4" width="13" alt="" /> CSE @ Daffodil International University<br><img src="https://raw.githubusercontent.com/sm-sayem-hossain/sm-sayem-hossain/main/assets/home.svg?v=4" width="13" alt="" /> Narayanganj, Bangladesh</sub>
+<sub>🎓 CSE @ Daffodil International University<br>🏠 Narayanganj, Bangladesh</sub>
 
 <br>
 
