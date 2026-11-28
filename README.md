@@ -70,5 +70,6 @@ Full Stack Developer
 
 ### Competitive Programming
 
-<b>Codeforces</b> <a href="https://codeforces.com/profile/sm-sayem-hossain">sm-sayem-hossain</a><br>
-<b>LeetCode</b> <a href="https://leetcode.com/u/sm-sayem-hossain">sm-sayem-hossain</a>
+<b>Codeforces</b> <a href="https://codeforces.com/profile/sm_sayem_hossain">sm_sayem_hossain</a><br>
+<b>LeetCode</b> <a href="https://leetcode.com/u/sm_sayem_hossain">sm_sayem_hossain</a><br>
+<b>CodeChef</b> <a href="https://www.codechef.com/users/sm_sayem">sm_sayem</a>
